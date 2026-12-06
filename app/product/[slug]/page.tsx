@@ -70,9 +70,9 @@ export default async function ProductPage({ params }: PageProps<"/product/[slug]
             )}
           </div>
           {!comingSoon && (
-            <div className="product-form">
+            <div className="product-form"><p className="purchase-note">Size list from the catalog snapshot. Confirm current options, price and availability at the existing store. Your selection here is not transferred.</p>
               <div className="select">
-                <select aria-label={text.selectOption} defaultValue="" required>
+                <select aria-label="Catalog size reference (confirm at store)" defaultValue="" required>
                   <option value="" disabled>
                     {text.selectOption}
                   </option>
@@ -86,7 +86,7 @@ export default async function ProductPage({ params }: PageProps<"/product/[slug]
               </div>
               {/* TEMPORARY: links to the live Big Cartel product page (lib/config.ts). */}
               <a className="button" href={addToCartUrl(product.slug)}>
-                {text.addToCart}
+                Choose options at the TTG store
               </a>
             </div>
           )}

@@ -1,5 +1,666 @@
 [
   {
+    "name": "LIFE IS TOUGH HOODIE",
+    "slug": "life-is-tough-hoodie",
+    "price": 40,
+    "status": "active",
+    "on_sale": false,
+    "category": {
+      "name": "HOODIES",
+      "permalink": "hoodies"
+    },
+    "categories": [
+      {
+        "name": "HOODIES",
+        "permalink": "hoodies"
+      }
+    ],
+    "options": [
+      {
+        "label": "HEATHER  GREY LRG",
+        "sold_out": false
+      },
+      {
+        "label": "HEATHER GREY XL",
+        "sold_out": false
+      },
+      {
+        "label": "CREAM LRG",
+        "sold_out": false
+      },
+      {
+        "label": "CREAM XL",
+        "sold_out": false
+      }
+    ],
+    "description": "Life is tough so why not show off your mental toughness by rocking the LIFE IS TOUGH hoodie from TOUGH TIMEZ GEAR ",
+    "images": [
+      {
+        "url": "https://assets.bigcartel.com/product_images/436596954/1801.png",
+        "width": 1638,
+        "height": 2048
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/392980458/HOOD_GREY_R1.png",
+        "width": 700,
+        "height": 700
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/392980455/HOOD_CREAM_R1.png",
+        "width": 700,
+        "height": 700
+      }
+    ]
+  },
+  {
+    "name": "TOUGH LONG SLEEVE",
+    "slug": "tough-long-sleeve",
+    "price": 30,
+    "status": "active",
+    "on_sale": false,
+    "category": {
+      "name": "Long sleeve tee's",
+      "permalink": "long-sleeve-tee-s"
+    },
+    "categories": [
+      {
+        "name": "Long sleeve tee's",
+        "permalink": "long-sleeve-tee-s"
+      }
+    ],
+    "options": [
+      {
+        "label": "WHITE XL",
+        "sold_out": false
+      },
+      {
+        "label": "WHITE LRG",
+        "sold_out": false
+      },
+      {
+        "label": "GREY LRG",
+        "sold_out": false
+      },
+      {
+        "label": "GREY XL",
+        "sold_out": false
+      }
+    ],
+    "description": "Life is Tough is now available in Long Sleeves to keep you warm this fall and winter .",
+    "images": [
+      {
+        "url": "https://assets.bigcartel.com/product_images/436580190/1795.png",
+        "width": 1638,
+        "height": 2048
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/392985273/LONGSLEEVE_WHITE_R3.png",
+        "width": 700,
+        "height": 700
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/392985270/LONGSLEEVE_GREY_R3.png",
+        "width": 700,
+        "height": 700
+      }
+    ]
+  },
+  {
+    "name": "LIFE IS TOUGH",
+    "slug": "life-is-tough",
+    "price": 19.99,
+    "status": "active",
+    "on_sale": false,
+    "category": {
+      "name": "Tshirts",
+      "permalink": "tshirts"
+    },
+    "categories": [
+      {
+        "name": "Tshirts",
+        "permalink": "tshirts"
+      }
+    ],
+    "options": [
+      {
+        "label": "Red Extra Large",
+        "sold_out": false
+      },
+      {
+        "label": "Red Double Extra   large",
+        "sold_out": false
+      },
+      {
+        "label": "Yellow   Large",
+        "sold_out": false
+      },
+      {
+        "label": "Yellow Extra  Large",
+        "sold_out": false
+      },
+      {
+        "label": "Yellow Double  Extra Large",
+        "sold_out": false
+      },
+      {
+        "label": "Cream Large",
+        "sold_out": false
+      },
+      {
+        "label": "Cream Extra Large",
+        "sold_out": false
+      },
+      {
+        "label": "Cream Double Extra  Large",
+        "sold_out": false
+      },
+      {
+        "label": "Sky Blue Large",
+        "sold_out": false
+      },
+      {
+        "label": "Sky Blue Extra  Large",
+        "sold_out": false
+      },
+      {
+        "label": "Sky Blue Doube Extra Large",
+        "sold_out": false
+      },
+      {
+        "label": "Red Large",
+        "sold_out": false
+      }
+    ],
+    "description": "In general life is tough so we  had to reprint the LIFE  IS TOUGH tee to remind you how you deal with it is more important than how tough it is .this is one of our best selling design hope you enjoy .",
+    "images": [
+      {
+        "url": "https://assets.bigcartel.com/product_images/436580115/1800.png",
+        "width": 1638,
+        "height": 2048
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/391899600/LifeisTought+Shirt-+White+R2.jpg",
+        "width": 1020,
+        "height": 1013
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/391899606/LifeisTought+Shirt-+Grey+R2.jpg",
+        "width": 1020,
+        "height": 1013
+      }
+    ]
+  },
+  {
+    "name": "SIGNATURE CLASSIC PULL OVER",
+    "slug": "signature-classic-pull-over",
+    "price": 60,
+    "status": "active",
+    "on_sale": false,
+    "category": {
+      "name": "HOODIES",
+      "permalink": "hoodies"
+    },
+    "categories": [
+      {
+        "name": "HOODIES",
+        "permalink": "hoodies"
+      }
+    ],
+    "options": [
+      {
+        "label": "Athletic Grey LG",
+        "sold_out": false
+      },
+      {
+        "label": "Athletic Grey XL",
+        "sold_out": false
+      },
+      {
+        "label": "SAND LG",
+        "sold_out": false
+      },
+      {
+        "label": "SAND XL",
+        "sold_out": false
+      },
+      {
+        "label": "CREAM XL",
+        "sold_out": false
+      },
+      {
+        "label": "OATMEAL HEATHER XL",
+        "sold_out": false
+      }
+    ],
+    "description": "Tough Timez Gear has been upgraded with a new  revamped look to bring forth fresh new energy . We like to introduce our New  logo brand  hoodie the Signature Classic Pull over .Hoodie is 100% breathable cotton made in the USA  .\r\n The  new   logo on all hoodies is not  silk screen printed .  This time our logo has been converted into a chenille patch  to provide a higher level of quality  .These Signature Classic Pull Overs are LIMITED EDITION and are only available in  the  colors  Grey,Sand,   .",
+    "images": [
+      {
+        "url": "https://assets.bigcartel.com/product_images/436580160/1797.png",
+        "width": 1638,
+        "height": 2048
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/393702885/IMG_20241109_093212~2.jpg",
+        "width": 3120,
+        "height": 4160
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/393702876/IMG_20241109_094601~2.jpg",
+        "width": 3120,
+        "height": 4160
+      }
+    ]
+  },
+  {
+    "name": "SALUTE WINDBREAKERS",
+    "slug": "salute-windbreakers",
+    "price": 65,
+    "status": "active",
+    "on_sale": false,
+    "category": {
+      "name": "WINDBREAKERS",
+      "permalink": "windbreakers"
+    },
+    "categories": [
+      {
+        "name": "WINDBREAKERS",
+        "permalink": "windbreakers"
+      }
+    ],
+    "options": [
+      {
+        "label": "BLACK CAMO LRG",
+        "sold_out": false
+      },
+      {
+        "label": "BLACK CAMO XL",
+        "sold_out": false
+      },
+      {
+        "label": "GREEN CAMO LRG",
+        "sold_out": false
+      },
+      {
+        "label": "GREEN XL",
+        "sold_out": false
+      }
+    ],
+    "description": "Tough Timez Gear presents ......\r\nThe Salute Windbreaker that is water resistant. Featuring a zipper pouch perfect for storing some cash and other items you don't want to carry in your pockets .This Salute Windbreaker will not only keep you warm this fall but will have you looking as cool as you wanna be .",
+    "images": [
+      {
+        "url": "https://assets.bigcartel.com/product_images/436580295/1798.png",
+        "width": 1638,
+        "height": 2048
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/393047958/GREENCAMO_R1.png",
+        "width": 600,
+        "height": 700
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/393047961/BLACKCAMO_R1.png",
+        "width": 2048,
+        "height": 2389
+      }
+    ]
+  },
+  {
+    "name": "CAMPAIGN TEE",
+    "slug": "campaign-tee",
+    "price": 30,
+    "status": "active",
+    "on_sale": false,
+    "category": {
+      "name": "Tshirts",
+      "permalink": "tshirts"
+    },
+    "categories": [
+      {
+        "name": "Tshirts",
+        "permalink": "tshirts"
+      }
+    ],
+    "options": [
+      {
+        "label": "BLACK XL",
+        "sold_out": false
+      },
+      {
+        "label": "BLACK 2XL",
+        "sold_out": false
+      },
+      {
+        "label": "WHITE LRG",
+        "sold_out": false
+      },
+      {
+        "label": "WHITE XL",
+        "sold_out": false
+      },
+      {
+        "label": "WHITE 2XL",
+        "sold_out": false
+      },
+      {
+        "label": "RED LRG",
+        "sold_out": false
+      },
+      {
+        "label": "RED XL",
+        "sold_out": false
+      },
+      {
+        "label": "RED 2XL",
+        "sold_out": false
+      },
+      {
+        "label": "BLACK LRG",
+        "sold_out": false
+      }
+    ],
+    "description": "Tough Timez Gear presents the CAMPAIGN tee.Promoting  The Tough Timez Gear  brand message to STAY FRESH.We wanted to create a design to, represent our brands message of : No Matter What Life Throws At You STAY FRESH.This Campaign tee is bound to spark conversations and bound to turn heads .When they see you rocking the Campaign tee .This shirt  is 100% premium breathable cotton made in the USA and cut to sit nice with your jeans or Cargos .",
+    "images": [
+      {
+        "url": "https://assets.bigcartel.com/product_images/425407200/1053.png",
+        "width": 1080,
+        "height": 1440
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/425407197/1052.png",
+        "width": 1080,
+        "height": 1440
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/425407194/1051.png",
+        "width": 1080,
+        "height": 1440
+      }
+    ]
+  },
+  {
+    "name": "SALUTE RUNNING SUIT",
+    "slug": "salute-pullover",
+    "price": 100,
+    "status": "active",
+    "on_sale": false,
+    "category": {
+      "name": "RUNNING SUIT",
+      "permalink": "running-suit"
+    },
+    "categories": [
+      {
+        "name": "RUNNING SUIT",
+        "permalink": "running-suit"
+      }
+    ],
+    "options": [
+      {
+        "label": "ERU- MD",
+        "sold_out": false
+      },
+      {
+        "label": "ERU-SM",
+        "sold_out": true
+      },
+      {
+        "label": "ERU-LRG",
+        "sold_out": false
+      },
+      {
+        "label": "ERU-XXL",
+        "sold_out": false
+      },
+      {
+        "label": "ERU -XL",
+        "sold_out": false
+      },
+      {
+        "label": "ATHLETIC GREY -SM",
+        "sold_out": false
+      },
+      {
+        "label": "ATHLETIC GREY MD",
+        "sold_out": false
+      },
+      {
+        "label": "ATHLETIC GREY - LRG",
+        "sold_out": false
+      },
+      {
+        "label": "ATHLETIC GREY  XL",
+        "sold_out": false
+      },
+      {
+        "label": "ATHLETIC GREY- XXL",
+        "sold_out": false
+      }
+    ],
+    "description": "Tough Timez Gear presents ...\r\nTHE SALUTE RUNNING SUIT \r\nHit the  Streets Running ,this Winter  In the New Salute Running Suits, These suits are 100% premium cotton and our logo is stitched in embroidery to give  that finishing touch .These running suits will  not only keep you looking in style but they will also  keep you warm at the same time. ",
+    "images": [
+      {
+        "url": "https://assets.bigcartel.com/product_images/415131273/1000000410.png",
+        "width": 1080,
+        "height": 1350
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/415131288/1000000411.png",
+        "width": 1080,
+        "height": 1350
+      }
+    ]
+  },
+  {
+    "name": "BRAND LOGO JUMP SUITS",
+    "slug": "brand-logo-jump-suits",
+    "price": 100,
+    "status": "active",
+    "on_sale": false,
+    "category": {
+      "name": "Sweat suit combo",
+      "permalink": "sweat-suit-combo"
+    },
+    "categories": [
+      {
+        "name": "Sweat suit combo",
+        "permalink": "sweat-suit-combo"
+      }
+    ],
+    "options": [
+      {
+        "label": "GREY LRG",
+        "sold_out": false
+      },
+      {
+        "label": "GREY XL",
+        "sold_out": false
+      },
+      {
+        "label": "GREY XXL",
+        "sold_out": false
+      },
+      {
+        "label": "GREEN MED",
+        "sold_out": false
+      },
+      {
+        "label": "GREEN LRG",
+        "sold_out": false
+      },
+      {
+        "label": "GREEN XL",
+        "sold_out": false
+      },
+      {
+        "label": "GREEN XXL",
+        "sold_out": false
+      },
+      {
+        "label": "BLACK MED",
+        "sold_out": false
+      },
+      {
+        "label": "BLACK LRG",
+        "sold_out": false
+      },
+      {
+        "label": "BLACK XL",
+        "sold_out": false
+      },
+      {
+        "label": "BLACK XXL",
+        "sold_out": false
+      },
+      {
+        "label": "GREY - MED",
+        "sold_out": false
+      }
+    ],
+    "description": "Introducing The Brand logo Jump Suits from Tough Timez Gear .These Jump Suits are 100% Premium breathable cotton and all Suits are made in the USA .The Brand Logo Jump Suits are available in 3 colors Grey,Green,and black and.\r\nThey are relax fit to not only give you flexibility to jump right into Fall action but to give you the comfort you need as well .",
+    "images": [
+      {
+        "url": "https://assets.bigcartel.com/product_images/432143103/1525.png",
+        "width": 5976,
+        "height": 7470
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/432143109/1527.png",
+        "width": 5976,
+        "height": 7470
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/432143106/1526.png",
+        "width": 5976,
+        "height": 7470
+      }
+    ]
+  },
+  {
+    "name": "SALUTE RUGBY",
+    "slug": "salute-rugby",
+    "price": 65,
+    "status": "active",
+    "on_sale": false,
+    "category": {
+      "name": "Polos",
+      "permalink": "polos"
+    },
+    "categories": [
+      {
+        "name": "Polos",
+        "permalink": "polos"
+      }
+    ],
+    "options": [
+      {
+        "label": "SALUTE RUGBY -Royal Blue -LRG",
+        "sold_out": false
+      },
+      {
+        "label": "SALUTE RUGBY -Royal Blue - XL",
+        "sold_out": false
+      },
+      {
+        "label": "SALUTE RUGBY -Royal Blue - 2X",
+        "sold_out": false
+      },
+      {
+        "label": "SALUTE RUGBY - Cream - LRG",
+        "sold_out": false
+      },
+      {
+        "label": "SALUTE RUGBY - Cream - XL",
+        "sold_out": false
+      },
+      {
+        "label": "SALUTE RUGBY -Cream- 2X",
+        "sold_out": false
+      }
+    ],
+    "description": "Tough Timez Gear presents ...\r\nThe Salute Rugby with embroidered Salute soldier logo and Brand logo in DTG .This Rugby is 100% breathable cotton ,made in the USA .All Rugby's are designed to be lose fit to provide flexibility and comfort.All Salute Rugby's are available in the colors Royal Blue ,Cream sizes LRG-XL .Salute Rugby is a complimentary pieces that fits  perfect with your cargos,denim jeans,and chino pants .",
+    "images": [
+      {
+        "url": "https://assets.bigcartel.com/product_images/431218110/1405.png",
+        "width": 1072,
+        "height": 1058
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/431218113/1406.png",
+        "width": 1290,
+        "height": 1032
+      }
+    ]
+  },
+  {
+    "name": "TTG  CARGO JOGGERS",
+    "slug": "ttg-cargo-joggers",
+    "price": 50,
+    "status": "active",
+    "on_sale": false,
+    "category": {
+      "name": "PANTS",
+      "permalink": "pants"
+    },
+    "categories": [
+      {
+        "name": "PANTS",
+        "permalink": "pants"
+      }
+    ],
+    "options": [
+      {
+        "label": "Khaki 38-32",
+        "sold_out": false
+      },
+      {
+        "label": "ARMY GREEN 38-32",
+        "sold_out": false
+      },
+      {
+        "label": "ARMY GREEN 34-32",
+        "sold_out": false
+      },
+      {
+        "label": "ARMY GREEN 32-32",
+        "sold_out": false
+      },
+      {
+        "label": "BLACK 38-32",
+        "sold_out": false
+      },
+      {
+        "label": "BLACK 34-32",
+        "sold_out": false
+      },
+      {
+        "label": "BLACK 32-32",
+        "sold_out": false
+      }
+    ],
+    "description": "Introducing the TTG CARGO JOGGERS.\r\nThese are all purpose cargos that can be worn with various Tops such as.....\r\n T-shirts,Polo's,Hoodies,Jackets to complete your outfit .Get the TTG CARGO JOGGERS available in Black,Army Green,and Khaki.",
+    "images": [
+      {
+        "url": "https://assets.bigcartel.com/product_images/392911509/IMG_20241027_130618.jpg",
+        "width": 2946,
+        "height": 4037
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/416242707/1000000485.jpg",
+        "width": 3000,
+        "height": 4000
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/392911518/IMG_20241027_131208.jpg",
+        "width": 3120,
+        "height": 4160
+      },
+      {
+        "url": "https://assets.bigcartel.com/product_images/392911512/IMG_20241027_130834.jpg",
+        "width": 3120,
+        "height": 4160
+      }
+    ]
+  },
+  {
     "name": "NEWS ANCHOR TEE",
     "slug": "news-anchor-tee",
     "price": 35,
@@ -133,519 +794,6 @@
         "url": "https://assets.bigcartel.com/product_images/432256689/1530.png",
         "width": 3375,
         "height": 4219
-      }
-    ]
-  },
-  {
-    "name": "BRAND LOGO JUMP SUITS",
-    "slug": "brand-logo-jump-suits",
-    "price": 100,
-    "status": "active",
-    "on_sale": false,
-    "category": {
-      "name": "Sweat suit combo",
-      "permalink": "sweat-suit-combo"
-    },
-    "categories": [
-      {
-        "name": "Sweat suit combo",
-        "permalink": "sweat-suit-combo"
-      }
-    ],
-    "options": [
-      {
-        "label": "GREY LRG",
-        "sold_out": false
-      },
-      {
-        "label": "GREY XL",
-        "sold_out": false
-      },
-      {
-        "label": "GREY XXL",
-        "sold_out": false
-      },
-      {
-        "label": "GREEN MED",
-        "sold_out": false
-      },
-      {
-        "label": "GREEN LRG",
-        "sold_out": false
-      },
-      {
-        "label": "GREEN XL",
-        "sold_out": false
-      },
-      {
-        "label": "GREEN XXL",
-        "sold_out": false
-      },
-      {
-        "label": "BLACK MED",
-        "sold_out": false
-      },
-      {
-        "label": "BLACK LRG",
-        "sold_out": false
-      },
-      {
-        "label": "BLACK XL",
-        "sold_out": false
-      },
-      {
-        "label": "BLACK XXL",
-        "sold_out": false
-      },
-      {
-        "label": "GREY - MED",
-        "sold_out": false
-      }
-    ],
-    "description": "Introducing The Brand logo Jump Suits from Tough Timez Gear .These Jump Suits are 100% Premium breathable cotton and all Suits are made in the USA .The Brand Logo Jump Suits are available in 3 colors Grey,Green,and black and.\r\nThey are relax fit to not only give you flexibility to jump right into Fall action but to give you the comfort you need as well .",
-    "images": [
-      {
-        "url": "https://assets.bigcartel.com/product_images/432143109/1527.png",
-        "width": 5976,
-        "height": 7470
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/432143103/1525.png",
-        "width": 5976,
-        "height": 7470
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/432143106/1526.png",
-        "width": 5976,
-        "height": 7470
-      }
-    ]
-  },
-  {
-    "name": "SALUTE RUGBY",
-    "slug": "salute-rugby",
-    "price": 65,
-    "status": "active",
-    "on_sale": false,
-    "category": {
-      "name": "Polos",
-      "permalink": "polos"
-    },
-    "categories": [
-      {
-        "name": "Polos",
-        "permalink": "polos"
-      }
-    ],
-    "options": [
-      {
-        "label": "SALUTE RUGBY -Royal Blue -LRG",
-        "sold_out": false
-      },
-      {
-        "label": "SALUTE RUGBY -Royal Blue - XL",
-        "sold_out": false
-      },
-      {
-        "label": "SALUTE RUGBY -Royal Blue - 2X",
-        "sold_out": false
-      },
-      {
-        "label": "SALUTE RUGBY - Cream - LRG",
-        "sold_out": false
-      },
-      {
-        "label": "SALUTE RUGBY - Cream - XL",
-        "sold_out": false
-      },
-      {
-        "label": "SALUTE RUGBY -Cream- 2X",
-        "sold_out": false
-      }
-    ],
-    "description": "Tough Timez Gear presents ...\r\nThe Salute Rugby with embroidered Salute soldier logo and Brand logo in DTG .This Rugby is 100% breathable cotton ,made in the USA .All Rugby's are designed to be lose fit to provide flexibility and comfort.All Salute Rugby's are available in the colors Royal Blue ,Cream sizes LRG-XL .Salute Rugby is a complimentary pieces that fits  perfect with your cargos,denim jeans,and chino pants .",
-    "images": [
-      {
-        "url": "https://assets.bigcartel.com/product_images/431218110/1405.png",
-        "width": 1072,
-        "height": 1058
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/431218113/1406.png",
-        "width": 1290,
-        "height": 1032
-      }
-    ]
-  },
-  {
-    "name": "LIFE IS TOUGH HOODIE",
-    "slug": "life-is-tough-hoodie",
-    "price": 40,
-    "status": "active",
-    "on_sale": false,
-    "category": {
-      "name": "HOODIES",
-      "permalink": "hoodies"
-    },
-    "categories": [
-      {
-        "name": "HOODIES",
-        "permalink": "hoodies"
-      }
-    ],
-    "options": [
-      {
-        "label": "HEATHER  GREY LRG",
-        "sold_out": false
-      },
-      {
-        "label": "HEATHER GREY XL",
-        "sold_out": false
-      },
-      {
-        "label": "CREAM LRG",
-        "sold_out": false
-      },
-      {
-        "label": "CREAM XL",
-        "sold_out": false
-      }
-    ],
-    "description": "Life is tough so why not show off your mental toughness by rocking the LIFE IS TOUGH hoodie from TOUGH TIMEZ GEAR ",
-    "images": [
-      {
-        "url": "https://assets.bigcartel.com/product_images/392980458/HOOD_GREY_R1.png",
-        "width": 700,
-        "height": 700
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/392980455/HOOD_CREAM_R1.png",
-        "width": 700,
-        "height": 700
-      }
-    ]
-  },
-  {
-    "name": "TOUGH LONG SLEEVE",
-    "slug": "tough-long-sleeve",
-    "price": 30,
-    "status": "active",
-    "on_sale": false,
-    "category": {
-      "name": "Long sleeve tee's",
-      "permalink": "long-sleeve-tee-s"
-    },
-    "categories": [
-      {
-        "name": "Long sleeve tee's",
-        "permalink": "long-sleeve-tee-s"
-      }
-    ],
-    "options": [
-      {
-        "label": "WHITE XL",
-        "sold_out": false
-      },
-      {
-        "label": "WHITE LRG",
-        "sold_out": false
-      },
-      {
-        "label": "GREY LRG",
-        "sold_out": false
-      },
-      {
-        "label": "GREY XL",
-        "sold_out": false
-      }
-    ],
-    "description": "Life is Tough is now available in Long Sleeves to keep you warm this fall and winter .",
-    "images": [
-      {
-        "url": "https://assets.bigcartel.com/product_images/392985273/LONGSLEEVE_WHITE_R3.png",
-        "width": 700,
-        "height": 700
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/416242530/1000000538.jpg",
-        "width": 3000,
-        "height": 4000
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/392985270/LONGSLEEVE_GREY_R3.png",
-        "width": 700,
-        "height": 700
-      }
-    ]
-  },
-  {
-    "name": "LIFE IS TOUGH",
-    "slug": "life-is-tough",
-    "price": 19.99,
-    "status": "active",
-    "on_sale": false,
-    "category": {
-      "name": "Tshirts",
-      "permalink": "tshirts"
-    },
-    "categories": [
-      {
-        "name": "Tshirts",
-        "permalink": "tshirts"
-      }
-    ],
-    "options": [
-      {
-        "label": "Red Extra Large",
-        "sold_out": false
-      },
-      {
-        "label": "Red Double Extra   large",
-        "sold_out": false
-      },
-      {
-        "label": "Yellow   Large",
-        "sold_out": false
-      },
-      {
-        "label": "Yellow Extra  Large",
-        "sold_out": false
-      },
-      {
-        "label": "Yellow Double  Extra Large",
-        "sold_out": false
-      },
-      {
-        "label": "Cream Large",
-        "sold_out": false
-      },
-      {
-        "label": "Cream Extra Large",
-        "sold_out": false
-      },
-      {
-        "label": "Cream Double Extra  Large",
-        "sold_out": false
-      },
-      {
-        "label": "Sky Blue Large",
-        "sold_out": false
-      },
-      {
-        "label": "Sky Blue Extra  Large",
-        "sold_out": false
-      },
-      {
-        "label": "Sky Blue Doube Extra Large",
-        "sold_out": false
-      },
-      {
-        "label": "Red Large",
-        "sold_out": false
-      }
-    ],
-    "description": "In general life is tough so we  had to reprint the LIFE  IS TOUGH tee to remind you how you deal with it is more important than how tough it is .this is one of our best selling design hope you enjoy .",
-    "images": [
-      {
-        "url": "https://assets.bigcartel.com/product_images/430802520/1377.jpg",
-        "width": 1080,
-        "height": 1080
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/391899600/LifeisTought+Shirt-+White+R2.jpg",
-        "width": 1020,
-        "height": 1013
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/391899606/LifeisTought+Shirt-+Grey+R2.jpg",
-        "width": 1020,
-        "height": 1013
-      }
-    ]
-  },
-  {
-    "name": "SALUTE RUNNING SUIT",
-    "slug": "salute-pullover",
-    "price": 100,
-    "status": "active",
-    "on_sale": false,
-    "category": {
-      "name": "RUNNING SUIT",
-      "permalink": "running-suit"
-    },
-    "categories": [
-      {
-        "name": "RUNNING SUIT",
-        "permalink": "running-suit"
-      }
-    ],
-    "options": [
-      {
-        "label": "ERU- MD",
-        "sold_out": false
-      },
-      {
-        "label": "ERU-SM",
-        "sold_out": true
-      },
-      {
-        "label": "ERU-LRG",
-        "sold_out": false
-      },
-      {
-        "label": "ERU-XXL",
-        "sold_out": false
-      },
-      {
-        "label": "ERU -XL",
-        "sold_out": false
-      },
-      {
-        "label": "ATHLETIC GREY -SM",
-        "sold_out": false
-      },
-      {
-        "label": "ATHLETIC GREY MD",
-        "sold_out": false
-      },
-      {
-        "label": "ATHLETIC GREY - LRG",
-        "sold_out": false
-      },
-      {
-        "label": "ATHLETIC GREY  XL",
-        "sold_out": false
-      },
-      {
-        "label": "ATHLETIC GREY- XXL",
-        "sold_out": false
-      }
-    ],
-    "description": "Tough Timez Gear presents ...\r\nTHE SALUTE RUNNING SUIT \r\nHit the  Streets Running ,this Winter  In the New Salute Running Suits, These suits are 100% premium cotton and our logo is stitched in embroidery to give  that finishing touch .These running suits will  not only keep you looking in style but they will also  keep you warm at the same time. ",
-    "images": [
-      {
-        "url": "https://assets.bigcartel.com/product_images/415131273/1000000410.png",
-        "width": 1080,
-        "height": 1350
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/415131288/1000000411.png",
-        "width": 1080,
-        "height": 1350
-      }
-    ]
-  },
-  {
-    "name": "SIGNATURE CLASSIC PULL OVER",
-    "slug": "signature-classic-pull-over",
-    "price": 60,
-    "status": "active",
-    "on_sale": false,
-    "category": {
-      "name": "HOODIES",
-      "permalink": "hoodies"
-    },
-    "categories": [
-      {
-        "name": "HOODIES",
-        "permalink": "hoodies"
-      }
-    ],
-    "options": [
-      {
-        "label": "Athletic Grey LG",
-        "sold_out": false
-      },
-      {
-        "label": "Athletic Grey XL",
-        "sold_out": false
-      },
-      {
-        "label": "SAND LG",
-        "sold_out": false
-      },
-      {
-        "label": "SAND XL",
-        "sold_out": false
-      },
-      {
-        "label": "CREAM XL",
-        "sold_out": false
-      },
-      {
-        "label": "OATMEAL HEATHER XL",
-        "sold_out": false
-      }
-    ],
-    "description": "Tough Timez Gear has been upgraded with a new  revamped look to bring forth fresh new energy . We like to introduce our New  logo brand  hoodie the Signature Classic Pull over .Hoodie is 100% breathable cotton made in the USA  .\r\n The  new   logo on all hoodies is not  silk screen printed .  This time our logo has been converted into a chenille patch  to provide a higher level of quality  .These Signature Classic Pull Overs are LIMITED EDITION and are only available in  the  colors  Grey,Sand,   .",
-    "images": [
-      {
-        "url": "https://assets.bigcartel.com/product_images/416242263/1000000462.jpg",
-        "width": 3000,
-        "height": 4000
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/393702885/IMG_20241109_093212~2.jpg",
-        "width": 3120,
-        "height": 4160
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/393702876/IMG_20241109_094601~2.jpg",
-        "width": 3120,
-        "height": 4160
-      }
-    ]
-  },
-  {
-    "name": "SALUTE WINDBREAKERS",
-    "slug": "salute-windbreakers",
-    "price": 65,
-    "status": "active",
-    "on_sale": false,
-    "category": {
-      "name": "WINDBREAKERS",
-      "permalink": "windbreakers"
-    },
-    "categories": [
-      {
-        "name": "WINDBREAKERS",
-        "permalink": "windbreakers"
-      }
-    ],
-    "options": [
-      {
-        "label": "BLACK CAMO LRG",
-        "sold_out": false
-      },
-      {
-        "label": "BLACK CAMO XL",
-        "sold_out": false
-      },
-      {
-        "label": "GREEN CAMO LRG",
-        "sold_out": false
-      },
-      {
-        "label": "GREEN XL",
-        "sold_out": false
-      }
-    ],
-    "description": "Tough Timez Gear presents ......\r\nThe Salute Windbreaker that is water resistant. Featuring a zipper pouch perfect for storing some cash and other items you don't want to carry in your pockets .This Salute Windbreaker will not only keep you warm this fall but will have you looking as cool as you wanna be .",
-    "images": [
-      {
-        "url": "https://assets.bigcartel.com/product_images/416242191/1000000466.jpg",
-        "width": 3000,
-        "height": 4000
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/393047958/GREENCAMO_R1.png",
-        "width": 600,
-        "height": 700
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/393047961/BLACKCAMO_R1.png",
-        "width": 2048,
-        "height": 2389
       }
     ]
   },
@@ -797,79 +945,6 @@
         "url": "https://assets.bigcartel.com/product_images/425951112/1143.jpg",
         "width": 2083,
         "height": 2083
-      }
-    ]
-  },
-  {
-    "name": "CAMPAIGN TEE",
-    "slug": "campaign-tee",
-    "price": 30,
-    "status": "active",
-    "on_sale": false,
-    "category": {
-      "name": "Tshirts",
-      "permalink": "tshirts"
-    },
-    "categories": [
-      {
-        "name": "Tshirts",
-        "permalink": "tshirts"
-      }
-    ],
-    "options": [
-      {
-        "label": "BLACK XL",
-        "sold_out": false
-      },
-      {
-        "label": "BLACK 2XL",
-        "sold_out": false
-      },
-      {
-        "label": "WHITE LRG",
-        "sold_out": false
-      },
-      {
-        "label": "WHITE XL",
-        "sold_out": false
-      },
-      {
-        "label": "WHITE 2XL",
-        "sold_out": false
-      },
-      {
-        "label": "RED LRG",
-        "sold_out": false
-      },
-      {
-        "label": "RED XL",
-        "sold_out": false
-      },
-      {
-        "label": "RED 2XL",
-        "sold_out": false
-      },
-      {
-        "label": "BLACK LRG",
-        "sold_out": false
-      }
-    ],
-    "description": "Tough Timez Gear presents the CAMPAIGN tee.Promoting  The Tough Timez Gear  brand message to STAY FRESH.We wanted to create a design to, represent our brands message of : No Matter What Life Throws At You STAY FRESH.This Campaign tee is bound to spark conversations and bound to turn heads .When they see you rocking the Campaign tee .This shirt  is 100% premium breathable cotton made in the USA and cut to sit nice with your jeans or Cargos .",
-    "images": [
-      {
-        "url": "https://assets.bigcartel.com/product_images/425407200/1053.png",
-        "width": 1080,
-        "height": 1440
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/425407194/1051.png",
-        "width": 1080,
-        "height": 1440
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/425407197/1052.png",
-        "width": 1080,
-        "height": 1440
       }
     ]
   },
@@ -1524,6 +1599,45 @@
     ]
   },
   {
+    "name": "2 for $60 Summer Deal 2",
+    "slug": "2-for-60-summer-deal-2",
+    "price": 60,
+    "status": "active",
+    "on_sale": false,
+    "category": {
+      "name": "Shorts",
+      "permalink": "shorts"
+    },
+    "categories": [
+      {
+        "name": "Shorts",
+        "permalink": "shorts"
+      }
+    ],
+    "options": [
+      {
+        "label": "Salute shorts Grey XL - Salute shorts Black XL",
+        "sold_out": false
+      },
+      {
+        "label": "Salute shorts Grey 2XL - Salute Shorts Black 2XL",
+        "sold_out": false
+      },
+      {
+        "label": "Salute Short Grey LRG - Salute Shorts Black LRG",
+        "sold_out": false
+      }
+    ],
+    "description": "Tough Timez Gear Presents...\r\nThe 2 for $60 Summer Deal 2, where you get 2 pair of shorts , for the price of Sixty  Dollars .In this deal you get, one pair of Grey Salute   Shorts  and one pair of Black Salute Shorts .\r\nAll shorts  are a 100% premium ,breathable cotton,made in the USA .\r\nThe Salute Shorts ,are available in the colors (Athletic Grey and Black ).\r\nThis Summer get the 2 for $60 Summer Deal 2 to not only get you right for the summer  but do it all while not breaking the bank .",
+    "images": [
+      {
+        "url": "https://assets.bigcartel.com/product_images/426390579/1198.png",
+        "width": 3375,
+        "height": 4219
+      }
+    ]
+  },
+  {
     "name": "2 for $30 Summer Deal 1",
     "slug": "2-for-30-summer-deal-1",
     "price": 30,
@@ -1573,45 +1687,6 @@
     "images": [
       {
         "url": "https://assets.bigcartel.com/product_images/426389571/1195.png",
-        "width": 3375,
-        "height": 4219
-      }
-    ]
-  },
-  {
-    "name": "2 for $60 Summer Deal 2",
-    "slug": "2-for-60-summer-deal-2",
-    "price": 60,
-    "status": "active",
-    "on_sale": false,
-    "category": {
-      "name": "Shorts",
-      "permalink": "shorts"
-    },
-    "categories": [
-      {
-        "name": "Shorts",
-        "permalink": "shorts"
-      }
-    ],
-    "options": [
-      {
-        "label": "Salute shorts Grey XL - Salute shorts Black XL",
-        "sold_out": false
-      },
-      {
-        "label": "Salute shorts Grey 2XL - Salute Shorts Black 2XL",
-        "sold_out": false
-      },
-      {
-        "label": "Salute Short Grey LRG - Salute Shorts Black LRG",
-        "sold_out": false
-      }
-    ],
-    "description": "Tough Timez Gear Presents...\r\nThe 2 for $60 Summer Deal 2, where you get 2 pair of shorts , for the price of Sixty  Dollars .In this deal you get, one pair of Grey Salute   Shorts  and one pair of Black Salute Shorts .\r\nAll shorts  are a 100% premium ,breathable cotton,made in the USA .\r\nThe Salute Shorts ,are available in the colors (Athletic Grey and Black ).\r\nThis Summer get the 2 for $60 Summer Deal 2 to not only get you right for the summer  but do it all while not breaking the bank .",
-    "images": [
-      {
-        "url": "https://assets.bigcartel.com/product_images/426390579/1198.png",
         "width": 3375,
         "height": 4219
       }
@@ -2093,76 +2168,6 @@
         "url": "https://assets.bigcartel.com/product_images/392935122/Gary+Colman+_Instagram+Post_+white-1.png",
         "width": 1080,
         "height": 1080
-      }
-    ]
-  },
-  {
-    "name": "TTG  CARGO JOGGERS",
-    "slug": "ttg-cargo-joggers",
-    "price": 50,
-    "status": "active",
-    "on_sale": false,
-    "category": {
-      "name": "PANTS",
-      "permalink": "pants"
-    },
-    "categories": [
-      {
-        "name": "PANTS",
-        "permalink": "pants"
-      }
-    ],
-    "options": [
-      {
-        "label": "Khaki 38-32",
-        "sold_out": false
-      },
-      {
-        "label": "ARMY GREEN 38-32",
-        "sold_out": false
-      },
-      {
-        "label": "ARMY GREEN 34-32",
-        "sold_out": false
-      },
-      {
-        "label": "ARMY GREEN 32-32",
-        "sold_out": false
-      },
-      {
-        "label": "BLACK 38-32",
-        "sold_out": false
-      },
-      {
-        "label": "BLACK 34-32",
-        "sold_out": false
-      },
-      {
-        "label": "BLACK 32-32",
-        "sold_out": false
-      }
-    ],
-    "description": "Introducing the TTG CARGO JOGGERS.\r\nThese are all purpose cargos that can be worn with various Tops such as.....\r\n T-shirts,Polo's,Hoodies,Jackets to complete your outfit .Get the TTG CARGO JOGGERS available in Black,Army Green,and Khaki.",
-    "images": [
-      {
-        "url": "https://assets.bigcartel.com/product_images/416242707/1000000485.jpg",
-        "width": 3000,
-        "height": 4000
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/392911509/IMG_20241027_130618.jpg",
-        "width": 2946,
-        "height": 4037
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/392911518/IMG_20241027_131208.jpg",
-        "width": 3120,
-        "height": 4160
-      },
-      {
-        "url": "https://assets.bigcartel.com/product_images/392911512/IMG_20241027_130834.jpg",
-        "width": 3120,
-        "height": 4160
       }
     ]
   },

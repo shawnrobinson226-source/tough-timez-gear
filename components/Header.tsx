@@ -1,38 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
-import Picture from "@/components/Picture";
-import { CartIcon } from "@/components/Icons";
-import { HeaderNav, HeaderSearch } from "@/components/HeaderControls";
-import { manifest, site } from "@/lib/data";
-import { pictureData } from "@/lib/images";
-
+import { site } from "@/lib/data";
+import CollectionMenu from "@/components/CollectionMenu";
 export default function Header() {
-  const { layout } = site;
-  const logo = pictureData(manifest.site.logo, {
-    alt: layout.logo.alt,
-    sizes: "(max-width: 668px) 274px, 421px",
-  });
-  return (
-    <header className="header">
-      <div className="wrapper header__inner">
-        <HeaderNav
-          shopLabel={layout.shopLabel}
-          categories={layout.headerNav}
-          menu={layout.menuNav}
-          social={layout.footer.social}
-        />
-        <div className="header__logo" data-shot="logo">
-          <Link href="/" title={layout.storeName}>
-            <Picture data={logo} className="header__logo-img" />
-          </Link>
-        </div>
-        <div className="header__cart">
-          <HeaderSearch label={layout.search.label} action={layout.search.action} inputName={layout.search.inputName} />
-          <Link className="icon-button" href="/cart">
-            <CartIcon />
-            <span className="visually-hidden">{layout.viewCart}</span>
-          </Link>
-        </div>
-      </div>
-    </header>
-  );
+ return <header className="store-header"><div className="wrapper store-header__inner"><Link className="store-logo" href="/" aria-label="Tough Timez Gear home"><Image src="/img/site/ttg-monogram.png" width={884} height={1181} alt="TTG monogram" priority /><span>TOUGH TIMEZ<br />GEAR</span></Link><nav className="store-nav" aria-label="Main navigation"><Link href="/products">Shop all</Link><CollectionMenu categories={site.categories} /><Link href="/mission-statement">Our story</Link></nav><Link className="store-search-link" href="/products#catalog-search">Search gear</Link></div></header>;
 }

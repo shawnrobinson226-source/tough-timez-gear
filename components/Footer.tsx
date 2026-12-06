@@ -1,43 +1,4 @@
 import Link from "next/link";
-import SocialLinks from "@/components/SocialLinks";
-import { site } from "@/lib/data";
-
-// The live cart count is session state; with no cart yet it is always 0.
-const CART_COUNT = "0";
-
 export default function Footer() {
-  const { footer } = site.layout;
-  return (
-    <footer className="footer">
-      <div className="wrapper footer__inner">
-        <ul className="footer__pages" aria-label="Footer main">
-          {footer.main.map((l) => (
-            <li key={l.href}>
-              <Link href={l.href}>{l.label.replace("{count}", CART_COUNT)}</Link>
-            </li>
-          ))}
-        </ul>
-        <ul className="footer__pages" aria-label="Footer categories">
-          {footer.categories.map((l) => (
-            <li key={l.href}>
-              <Link href={l.href}>{l.label.trim()}</Link>
-            </li>
-          ))}
-        </ul>
-        <ul className="footer__pages" aria-label="Footer pages">
-          {footer.pages.map((l) => (
-            <li key={l.href}>
-              <Link href={l.href} prefetch={false}>
-                {l.label.trim()}
-              </Link>
-            </li>
-          ))}
-        </ul>
-        <nav aria-label="Social links">
-          <SocialLinks social={footer.social} />
-        </nav>
-        <div className="footer__tagline">{footer.tagline}</div>
-      </div>
-    </footer>
-  );
+ return <footer className="store-footer"><div className="wrapper footer-grid"><div><p className="footer-wordmark">TOUGH TIMEZ GEAR</p><p>No matter what life throws at you.<br />STAY FRESH.</p></div><nav aria-label="Footer shopping"><h2>Explore</h2><Link href="/products">All gear</Link><Link href="/mission-statement">Our story</Link><Link href="/brand-library">Brand library</Link><Link href="/tough-timez-gear-media">TTG media</Link></nav><nav aria-label="Customer service"><h2>Here to help</h2><a href="https://www.toughtimezgear.com/contact">Contact the store</a><a href="https://www.toughtimezgear.com/refund-policy">Return policy</a><a href="https://www.toughtimezgear.com/terms-of-service">Terms of service</a></nav><nav aria-label="Social"><h2>Stay connected</h2><a href="https://www.instagram.com/toughtimezgear/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.toughtimezgear.com">Visit the existing store</a></nav></div><div className="wrapper footer-note">Website design test · Product availability and prices are confirmed at the existing store.</div></footer>;
 }

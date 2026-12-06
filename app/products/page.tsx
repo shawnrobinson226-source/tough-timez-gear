@@ -17,6 +17,7 @@ export default async function ProductsPage({ searchParams }: Props) {
   return (
     <>
       <h1 className="page-title">{term === undefined ? site.listing.productsTitle : site.listing.searchTitle}</h1>
+      <form action="/products" className="catalog-search" id="catalog-search"><label htmlFor="search">Find your gear</label><div><input id="search" name="search" type="search" defaultValue={term ?? ""} placeholder="Search tees, hoodies, designs…" /><button className="button" type="submit">Search</button></div></form>
       {list.length ? <ProductGrid products={list} /> : <div className="message-banner">{site.listing.noProducts}</div>}
     </>
   );

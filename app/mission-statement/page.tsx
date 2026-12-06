@@ -1,10 +1,7 @@
-import CustomPage from "@/components/CustomPage";
+import Link from "next/link";
+import Image from "next/image";
 import { site } from "@/lib/data";
-import { metaFor } from "@/lib/metadata";
-
-export const metadata = metaFor("/mission-statement");
-
-export default function MissionStatementPage() {
-  const page = site.pages["mission-statement"];
-  return <CustomPage title={page.title} html={page.html} />;
+export const metadata={title:"Our Story | Tough Timez Gear",description:"The purpose behind Tough Timez Gear: clothing and inspiration for the human experience."};
+export default function StoryPage(){
+ return <article className="story-page"><header className="story-heading"><p className="eyebrow">THE PURPOSE BEHIND THE GEAR</p><h1>Live Free,<br />True &amp; Unique.</h1><p className="story-deck">Clothing. Self-expression. The human experience.</p></header><div className="story-editorial"><div><h2>Why Tough Timez Gear?</h2><p>TTG exists to bring gear and inspiration to the human experience. Clothing gives that purpose a visible form: the designs you choose, the name you wear, and the way you express yourself.</p><p>Life includes challenges, joy, humor and individuality. Tough Timez Gear makes room for all of it. The message stays with you: no matter what life throws at you, STAY FRESH.</p><h2>The design at the center.</h2><p>Life Is Tough puts a core TTG idea on the garment. The brand logos keep the name recognizable. Salute the Truth has its own place as a dedicated collection within Tough Timez Gear.</p><div className="story-actions"><Link className="button" href="/collections/life-is-tough">Explore Life Is Tough</Link><Link className="text-link" href="/collections/brand-logos">Wear the TTG name</Link></div></div><aside className="story-statement"><Image src="/img/site/ttg-monogram.png" width={884} height={1181} alt="TTG monogram" /><p>THE BRAND THAT REPRESENTS</p><strong>NO MATTER WHAT LIFE THROWS AT YOU!<br />STAY FRESH.</strong></aside></div><section className="founder-source"><p className="eyebrow">FROM THE BRAND</p><h2>The original mission.</h2><div className="original-mission" dangerouslySetInnerHTML={{__html:site.pages["mission-statement"].html}} /><p><a className="text-link" href="https://shoutoutatlanta.com/meet-shay-palmer-streetwear-brand-owner/" target="_blank" rel="noopener noreferrer">Read Shay’s founder interview at Shoutout Atlanta</a></p></section></article>;
 }

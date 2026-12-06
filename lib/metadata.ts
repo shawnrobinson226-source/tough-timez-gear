@@ -12,7 +12,8 @@ const ogImageUrl = (url: string | null) =>
 // Metadata exactly as live serves it for a route; falls back to the site defaults.
 export function metaFor(route: string, fallbackTitle?: string): Metadata {
   const m = routeMeta[route];
-  const title = m?.title ?? (fallbackTitle ? `${fallbackTitle} | ${site.metadata.og.siteName}` : site.metadata.title);
+  const originalTitle = m?.title ?? (fallbackTitle ? `${fallbackTitle} | Tough Timez Gear` : "Tough Timez Gear");
+  const title = originalTitle.replaceAll("www.toughtimezgear.com", "Tough Timez Gear");
   const description = m?.description ?? site.metadata.description;
   const image = ogImageUrl(m?.ogImage ?? site.metadata.og.image);
   return {

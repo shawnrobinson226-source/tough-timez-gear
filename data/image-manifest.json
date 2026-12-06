@@ -264,154 +264,145 @@
     "brand-logo-jump-suits": [
       {
         "index": 1,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/432143109/1527.png",
-        "feedWidth": 5976,
-        "feedHeight": 7470,
         "width": 3200,
         "height": 4000,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/432143103/1525.png",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/brand-logo-jump-suits/1-640.avif"
+            "format": "webp",
+            "src": "/img/products/brand-logo-jump-suits/r3-1-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/brand-logo-jump-suits/1-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/brand-logo-jump-suits/1-960.avif"
+            "src": "/img/products/brand-logo-jump-suits/r3-1-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/brand-logo-jump-suits/1-960.webp"
+            "src": "/img/products/brand-logo-jump-suits/r3-1-960.webp"
           },
           {
-            "width": 1440,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/brand-logo-jump-suits/1-1440.avif"
+            "src": "/img/products/brand-logo-jump-suits/r3-1-960.avif"
           },
           {
             "width": 1440,
             "format": "webp",
-            "src": "/img/products/brand-logo-jump-suits/1-1440.webp"
+            "src": "/img/products/brand-logo-jump-suits/r3-1-1440.webp"
           },
           {
-            "width": 2000,
+            "width": 1440,
             "format": "avif",
-            "src": "/img/products/brand-logo-jump-suits/1-2000.avif"
+            "src": "/img/products/brand-logo-jump-suits/r3-1-1440.avif"
           },
           {
             "width": 2000,
             "format": "webp",
-            "src": "/img/products/brand-logo-jump-suits/1-2000.webp"
+            "src": "/img/products/brand-logo-jump-suits/r3-1-2000.webp"
+          },
+          {
+            "width": 2000,
+            "format": "avif",
+            "src": "/img/products/brand-logo-jump-suits/r3-1-2000.avif"
           }
         ]
       },
       {
         "index": 2,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/432143103/1525.png",
-        "feedWidth": 5976,
-        "feedHeight": 7470,
         "width": 3200,
         "height": 4000,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/432143109/1527.png",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/brand-logo-jump-suits/2-640.avif"
+            "format": "webp",
+            "src": "/img/products/brand-logo-jump-suits/r3-2-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/brand-logo-jump-suits/2-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/brand-logo-jump-suits/2-960.avif"
+            "src": "/img/products/brand-logo-jump-suits/r3-2-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/brand-logo-jump-suits/2-960.webp"
+            "src": "/img/products/brand-logo-jump-suits/r3-2-960.webp"
           },
           {
-            "width": 1440,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/brand-logo-jump-suits/2-1440.avif"
+            "src": "/img/products/brand-logo-jump-suits/r3-2-960.avif"
           },
           {
             "width": 1440,
             "format": "webp",
-            "src": "/img/products/brand-logo-jump-suits/2-1440.webp"
+            "src": "/img/products/brand-logo-jump-suits/r3-2-1440.webp"
           },
           {
-            "width": 2000,
+            "width": 1440,
             "format": "avif",
-            "src": "/img/products/brand-logo-jump-suits/2-2000.avif"
+            "src": "/img/products/brand-logo-jump-suits/r3-2-1440.avif"
           },
           {
             "width": 2000,
             "format": "webp",
-            "src": "/img/products/brand-logo-jump-suits/2-2000.webp"
+            "src": "/img/products/brand-logo-jump-suits/r3-2-2000.webp"
+          },
+          {
+            "width": 2000,
+            "format": "avif",
+            "src": "/img/products/brand-logo-jump-suits/r3-2-2000.avif"
           }
         ]
       },
       {
         "index": 3,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/432143106/1526.png",
-        "feedWidth": 5976,
-        "feedHeight": 7470,
         "width": 3200,
         "height": 4000,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/432143106/1526.png",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/brand-logo-jump-suits/3-640.avif"
+            "format": "webp",
+            "src": "/img/products/brand-logo-jump-suits/r3-3-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/brand-logo-jump-suits/3-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/brand-logo-jump-suits/3-960.avif"
+            "src": "/img/products/brand-logo-jump-suits/r3-3-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/brand-logo-jump-suits/3-960.webp"
+            "src": "/img/products/brand-logo-jump-suits/r3-3-960.webp"
           },
           {
-            "width": 1440,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/brand-logo-jump-suits/3-1440.avif"
+            "src": "/img/products/brand-logo-jump-suits/r3-3-960.avif"
           },
           {
             "width": 1440,
             "format": "webp",
-            "src": "/img/products/brand-logo-jump-suits/3-1440.webp"
+            "src": "/img/products/brand-logo-jump-suits/r3-3-1440.webp"
           },
           {
-            "width": 2000,
+            "width": 1440,
             "format": "avif",
-            "src": "/img/products/brand-logo-jump-suits/3-2000.avif"
+            "src": "/img/products/brand-logo-jump-suits/r3-3-1440.avif"
           },
           {
             "width": 2000,
             "format": "webp",
-            "src": "/img/products/brand-logo-jump-suits/3-2000.webp"
+            "src": "/img/products/brand-logo-jump-suits/r3-3-2000.webp"
+          },
+          {
+            "width": 2000,
+            "format": "avif",
+            "src": "/img/products/brand-logo-jump-suits/r3-3-2000.avif"
           }
         ]
       }
@@ -503,63 +494,105 @@
     "life-is-tough-hoodie": [
       {
         "index": 1,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/392980458/HOOD_GREY_R1.png",
-        "feedWidth": 700,
-        "feedHeight": 700,
-        "width": 700,
-        "height": 700,
+        "width": 1638,
+        "height": 2048,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/436596954/1801.png",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/life-is-tough-hoodie/1-640.avif"
+            "format": "webp",
+            "src": "/img/products/life-is-tough-hoodie/r3-1-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/life-is-tough-hoodie/1-640.webp"
-          },
-          {
-            "width": 700,
             "format": "avif",
-            "src": "/img/products/life-is-tough-hoodie/1-700.avif"
+            "src": "/img/products/life-is-tough-hoodie/r3-1-640.avif"
           },
           {
-            "width": 700,
+            "width": 960,
             "format": "webp",
-            "src": "/img/products/life-is-tough-hoodie/1-700.webp"
+            "src": "/img/products/life-is-tough-hoodie/r3-1-960.webp"
+          },
+          {
+            "width": 960,
+            "format": "avif",
+            "src": "/img/products/life-is-tough-hoodie/r3-1-960.avif"
+          },
+          {
+            "width": 1440,
+            "format": "webp",
+            "src": "/img/products/life-is-tough-hoodie/r3-1-1440.webp"
+          },
+          {
+            "width": 1440,
+            "format": "avif",
+            "src": "/img/products/life-is-tough-hoodie/r3-1-1440.avif"
+          },
+          {
+            "width": 1638,
+            "format": "webp",
+            "src": "/img/products/life-is-tough-hoodie/r3-1-1638.webp"
+          },
+          {
+            "width": 1638,
+            "format": "avif",
+            "src": "/img/products/life-is-tough-hoodie/r3-1-1638.avif"
           }
         ]
       },
       {
         "index": 2,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/392980455/HOOD_CREAM_R1.png",
-        "feedWidth": 700,
-        "feedHeight": 700,
         "width": 700,
         "height": 700,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/392980458/HOOD_GREY_R1.png",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/life-is-tough-hoodie/2-640.avif"
+            "format": "webp",
+            "src": "/img/products/life-is-tough-hoodie/r3-2-640.webp"
           },
           {
             "width": 640,
+            "format": "avif",
+            "src": "/img/products/life-is-tough-hoodie/r3-2-640.avif"
+          },
+          {
+            "width": 700,
             "format": "webp",
-            "src": "/img/products/life-is-tough-hoodie/2-640.webp"
+            "src": "/img/products/life-is-tough-hoodie/r3-2-700.webp"
           },
           {
             "width": 700,
             "format": "avif",
-            "src": "/img/products/life-is-tough-hoodie/2-700.avif"
+            "src": "/img/products/life-is-tough-hoodie/r3-2-700.avif"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "width": 700,
+        "height": 700,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/392980455/HOOD_CREAM_R1.png",
+        "files": [
+          {
+            "width": 640,
+            "format": "webp",
+            "src": "/img/products/life-is-tough-hoodie/r3-3-640.webp"
+          },
+          {
+            "width": 640,
+            "format": "avif",
+            "src": "/img/products/life-is-tough-hoodie/r3-3-640.avif"
           },
           {
             "width": 700,
             "format": "webp",
-            "src": "/img/products/life-is-tough-hoodie/2-700.webp"
+            "src": "/img/products/life-is-tough-hoodie/r3-3-700.webp"
+          },
+          {
+            "width": 700,
+            "format": "avif",
+            "src": "/img/products/life-is-tough-hoodie/r3-3-700.avif"
           }
         ]
       }
@@ -567,114 +600,105 @@
     "tough-long-sleeve": [
       {
         "index": 1,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/392985273/LONGSLEEVE_WHITE_R3.png",
-        "feedWidth": 700,
-        "feedHeight": 700,
-        "width": 700,
-        "height": 700,
+        "width": 1638,
+        "height": 2048,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/436580190/1795.png",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/tough-long-sleeve/1-640.avif"
+            "format": "webp",
+            "src": "/img/products/tough-long-sleeve/r3-1-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/tough-long-sleeve/1-640.webp"
-          },
-          {
-            "width": 700,
             "format": "avif",
-            "src": "/img/products/tough-long-sleeve/1-700.avif"
+            "src": "/img/products/tough-long-sleeve/r3-1-640.avif"
           },
           {
-            "width": 700,
+            "width": 960,
             "format": "webp",
-            "src": "/img/products/tough-long-sleeve/1-700.webp"
+            "src": "/img/products/tough-long-sleeve/r3-1-960.webp"
+          },
+          {
+            "width": 960,
+            "format": "avif",
+            "src": "/img/products/tough-long-sleeve/r3-1-960.avif"
+          },
+          {
+            "width": 1440,
+            "format": "webp",
+            "src": "/img/products/tough-long-sleeve/r3-1-1440.webp"
+          },
+          {
+            "width": 1440,
+            "format": "avif",
+            "src": "/img/products/tough-long-sleeve/r3-1-1440.avif"
+          },
+          {
+            "width": 1638,
+            "format": "webp",
+            "src": "/img/products/tough-long-sleeve/r3-1-1638.webp"
+          },
+          {
+            "width": 1638,
+            "format": "avif",
+            "src": "/img/products/tough-long-sleeve/r3-1-1638.avif"
           }
         ]
       },
       {
         "index": 2,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/416242530/1000000538.jpg",
-        "feedWidth": 3000,
-        "feedHeight": 4000,
-        "width": 3000,
-        "height": 4000,
+        "width": 700,
+        "height": 700,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/392985273/LONGSLEEVE_WHITE_R3.png",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/tough-long-sleeve/2-640.avif"
+            "format": "webp",
+            "src": "/img/products/tough-long-sleeve/r3-2-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/tough-long-sleeve/2-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/tough-long-sleeve/2-960.avif"
+            "src": "/img/products/tough-long-sleeve/r3-2-640.avif"
           },
           {
-            "width": 960,
+            "width": 700,
             "format": "webp",
-            "src": "/img/products/tough-long-sleeve/2-960.webp"
+            "src": "/img/products/tough-long-sleeve/r3-2-700.webp"
           },
           {
-            "width": 1440,
+            "width": 700,
             "format": "avif",
-            "src": "/img/products/tough-long-sleeve/2-1440.avif"
-          },
-          {
-            "width": 1440,
-            "format": "webp",
-            "src": "/img/products/tough-long-sleeve/2-1440.webp"
-          },
-          {
-            "width": 2000,
-            "format": "avif",
-            "src": "/img/products/tough-long-sleeve/2-2000.avif"
-          },
-          {
-            "width": 2000,
-            "format": "webp",
-            "src": "/img/products/tough-long-sleeve/2-2000.webp"
+            "src": "/img/products/tough-long-sleeve/r3-2-700.avif"
           }
         ]
       },
       {
         "index": 3,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/392985270/LONGSLEEVE_GREY_R3.png",
-        "feedWidth": 700,
-        "feedHeight": 700,
         "width": 700,
         "height": 700,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/392985270/LONGSLEEVE_GREY_R3.png",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/tough-long-sleeve/3-640.avif"
+            "format": "webp",
+            "src": "/img/products/tough-long-sleeve/r3-3-640.webp"
           },
           {
             "width": 640,
+            "format": "avif",
+            "src": "/img/products/tough-long-sleeve/r3-3-640.avif"
+          },
+          {
+            "width": 700,
             "format": "webp",
-            "src": "/img/products/tough-long-sleeve/3-640.webp"
+            "src": "/img/products/tough-long-sleeve/r3-3-700.webp"
           },
           {
             "width": 700,
             "format": "avif",
-            "src": "/img/products/tough-long-sleeve/3-700.avif"
-          },
-          {
-            "width": 700,
-            "format": "webp",
-            "src": "/img/products/tough-long-sleeve/3-700.webp"
+            "src": "/img/products/tough-long-sleeve/r3-3-700.avif"
           }
         ]
       }
@@ -682,124 +706,125 @@
     "life-is-tough": [
       {
         "index": 1,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/430802520/1377.jpg",
-        "feedWidth": 1080,
-        "feedHeight": 1080,
-        "width": 1080,
-        "height": 1080,
+        "width": 1638,
+        "height": 2048,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/436580115/1800.png",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/life-is-tough/1-640.avif"
+            "format": "webp",
+            "src": "/img/products/life-is-tough/r3-1-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/life-is-tough/1-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/life-is-tough/1-960.avif"
+            "src": "/img/products/life-is-tough/r3-1-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/life-is-tough/1-960.webp"
+            "src": "/img/products/life-is-tough/r3-1-960.webp"
           },
           {
-            "width": 1080,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/life-is-tough/1-1080.avif"
+            "src": "/img/products/life-is-tough/r3-1-960.avif"
           },
           {
-            "width": 1080,
+            "width": 1440,
             "format": "webp",
-            "src": "/img/products/life-is-tough/1-1080.webp"
+            "src": "/img/products/life-is-tough/r3-1-1440.webp"
+          },
+          {
+            "width": 1440,
+            "format": "avif",
+            "src": "/img/products/life-is-tough/r3-1-1440.avif"
+          },
+          {
+            "width": 1638,
+            "format": "webp",
+            "src": "/img/products/life-is-tough/r3-1-1638.webp"
+          },
+          {
+            "width": 1638,
+            "format": "avif",
+            "src": "/img/products/life-is-tough/r3-1-1638.avif"
           }
         ]
       },
       {
         "index": 2,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/391899600/LifeisTought+Shirt-+White+R2.jpg",
-        "feedWidth": 1020,
-        "feedHeight": 1013,
         "width": 1020,
         "height": 1013,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/391899600/LifeisTought+Shirt-+White+R2.jpg",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/life-is-tough/2-640.avif"
+            "format": "webp",
+            "src": "/img/products/life-is-tough/r3-2-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/life-is-tough/2-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/life-is-tough/2-960.avif"
+            "src": "/img/products/life-is-tough/r3-2-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/life-is-tough/2-960.webp"
+            "src": "/img/products/life-is-tough/r3-2-960.webp"
           },
           {
-            "width": 1020,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/life-is-tough/2-1020.avif"
+            "src": "/img/products/life-is-tough/r3-2-960.avif"
           },
           {
             "width": 1020,
             "format": "webp",
-            "src": "/img/products/life-is-tough/2-1020.webp"
+            "src": "/img/products/life-is-tough/r3-2-1020.webp"
+          },
+          {
+            "width": 1020,
+            "format": "avif",
+            "src": "/img/products/life-is-tough/r3-2-1020.avif"
           }
         ]
       },
       {
         "index": 3,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/391899606/LifeisTought+Shirt-+Grey+R2.jpg",
-        "feedWidth": 1020,
-        "feedHeight": 1013,
         "width": 1020,
         "height": 1013,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/391899606/LifeisTought+Shirt-+Grey+R2.jpg",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/life-is-tough/3-640.avif"
+            "format": "webp",
+            "src": "/img/products/life-is-tough/r3-3-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/life-is-tough/3-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/life-is-tough/3-960.avif"
+            "src": "/img/products/life-is-tough/r3-3-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/life-is-tough/3-960.webp"
+            "src": "/img/products/life-is-tough/r3-3-960.webp"
           },
           {
-            "width": 1020,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/life-is-tough/3-1020.avif"
+            "src": "/img/products/life-is-tough/r3-3-960.avif"
           },
           {
             "width": 1020,
             "format": "webp",
-            "src": "/img/products/life-is-tough/3-1020.webp"
+            "src": "/img/products/life-is-tough/r3-3-1020.webp"
+          },
+          {
+            "width": 1020,
+            "format": "avif",
+            "src": "/img/products/life-is-tough/r3-3-1020.avif"
           }
         ]
       }
@@ -891,154 +916,145 @@
     "signature-classic-pull-over": [
       {
         "index": 1,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/416242263/1000000462.jpg",
-        "feedWidth": 3000,
-        "feedHeight": 4000,
-        "width": 3000,
-        "height": 4000,
+        "width": 1638,
+        "height": 2048,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/436580160/1797.png",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/signature-classic-pull-over/1-640.avif"
+            "format": "webp",
+            "src": "/img/products/signature-classic-pull-over/r3-1-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/signature-classic-pull-over/1-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/signature-classic-pull-over/1-960.avif"
+            "src": "/img/products/signature-classic-pull-over/r3-1-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/signature-classic-pull-over/1-960.webp"
+            "src": "/img/products/signature-classic-pull-over/r3-1-960.webp"
           },
           {
-            "width": 1440,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/signature-classic-pull-over/1-1440.avif"
+            "src": "/img/products/signature-classic-pull-over/r3-1-960.avif"
           },
           {
             "width": 1440,
             "format": "webp",
-            "src": "/img/products/signature-classic-pull-over/1-1440.webp"
+            "src": "/img/products/signature-classic-pull-over/r3-1-1440.webp"
           },
           {
-            "width": 2000,
+            "width": 1440,
             "format": "avif",
-            "src": "/img/products/signature-classic-pull-over/1-2000.avif"
+            "src": "/img/products/signature-classic-pull-over/r3-1-1440.avif"
           },
           {
-            "width": 2000,
+            "width": 1638,
             "format": "webp",
-            "src": "/img/products/signature-classic-pull-over/1-2000.webp"
+            "src": "/img/products/signature-classic-pull-over/r3-1-1638.webp"
+          },
+          {
+            "width": 1638,
+            "format": "avif",
+            "src": "/img/products/signature-classic-pull-over/r3-1-1638.avif"
           }
         ]
       },
       {
         "index": 2,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/393702885/IMG_20241109_093212~2.jpg",
-        "feedWidth": 3120,
-        "feedHeight": 4160,
         "width": 3120,
         "height": 4160,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/393702885/IMG_20241109_093212~2.jpg",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/signature-classic-pull-over/2-640.avif"
+            "format": "webp",
+            "src": "/img/products/signature-classic-pull-over/r3-2-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/signature-classic-pull-over/2-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/signature-classic-pull-over/2-960.avif"
+            "src": "/img/products/signature-classic-pull-over/r3-2-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/signature-classic-pull-over/2-960.webp"
+            "src": "/img/products/signature-classic-pull-over/r3-2-960.webp"
           },
           {
-            "width": 1440,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/signature-classic-pull-over/2-1440.avif"
+            "src": "/img/products/signature-classic-pull-over/r3-2-960.avif"
           },
           {
             "width": 1440,
             "format": "webp",
-            "src": "/img/products/signature-classic-pull-over/2-1440.webp"
+            "src": "/img/products/signature-classic-pull-over/r3-2-1440.webp"
           },
           {
-            "width": 2000,
+            "width": 1440,
             "format": "avif",
-            "src": "/img/products/signature-classic-pull-over/2-2000.avif"
+            "src": "/img/products/signature-classic-pull-over/r3-2-1440.avif"
           },
           {
             "width": 2000,
             "format": "webp",
-            "src": "/img/products/signature-classic-pull-over/2-2000.webp"
+            "src": "/img/products/signature-classic-pull-over/r3-2-2000.webp"
+          },
+          {
+            "width": 2000,
+            "format": "avif",
+            "src": "/img/products/signature-classic-pull-over/r3-2-2000.avif"
           }
         ]
       },
       {
         "index": 3,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/393702876/IMG_20241109_094601~2.jpg",
-        "feedWidth": 3120,
-        "feedHeight": 4160,
         "width": 3120,
         "height": 4160,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/393702876/IMG_20241109_094601~2.jpg",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/signature-classic-pull-over/3-640.avif"
+            "format": "webp",
+            "src": "/img/products/signature-classic-pull-over/r3-3-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/signature-classic-pull-over/3-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/signature-classic-pull-over/3-960.avif"
+            "src": "/img/products/signature-classic-pull-over/r3-3-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/signature-classic-pull-over/3-960.webp"
+            "src": "/img/products/signature-classic-pull-over/r3-3-960.webp"
           },
           {
-            "width": 1440,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/signature-classic-pull-over/3-1440.avif"
+            "src": "/img/products/signature-classic-pull-over/r3-3-960.avif"
           },
           {
             "width": 1440,
             "format": "webp",
-            "src": "/img/products/signature-classic-pull-over/3-1440.webp"
+            "src": "/img/products/signature-classic-pull-over/r3-3-1440.webp"
           },
           {
-            "width": 2000,
+            "width": 1440,
             "format": "avif",
-            "src": "/img/products/signature-classic-pull-over/3-2000.avif"
+            "src": "/img/products/signature-classic-pull-over/r3-3-1440.avif"
           },
           {
             "width": 2000,
             "format": "webp",
-            "src": "/img/products/signature-classic-pull-over/3-2000.webp"
+            "src": "/img/products/signature-classic-pull-over/r3-3-2000.webp"
+          },
+          {
+            "width": 2000,
+            "format": "avif",
+            "src": "/img/products/signature-classic-pull-over/r3-3-2000.avif"
           }
         ]
       }
@@ -1046,124 +1062,115 @@
     "salute-windbreakers": [
       {
         "index": 1,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/416242191/1000000466.jpg",
-        "feedWidth": 3000,
-        "feedHeight": 4000,
-        "width": 3000,
-        "height": 4000,
+        "width": 1638,
+        "height": 2048,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/436580295/1798.png",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/salute-windbreakers/1-640.avif"
+            "format": "webp",
+            "src": "/img/products/salute-windbreakers/r3-1-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/salute-windbreakers/1-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/salute-windbreakers/1-960.avif"
+            "src": "/img/products/salute-windbreakers/r3-1-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/salute-windbreakers/1-960.webp"
+            "src": "/img/products/salute-windbreakers/r3-1-960.webp"
           },
           {
-            "width": 1440,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/salute-windbreakers/1-1440.avif"
+            "src": "/img/products/salute-windbreakers/r3-1-960.avif"
           },
           {
             "width": 1440,
             "format": "webp",
-            "src": "/img/products/salute-windbreakers/1-1440.webp"
+            "src": "/img/products/salute-windbreakers/r3-1-1440.webp"
           },
           {
-            "width": 2000,
+            "width": 1440,
             "format": "avif",
-            "src": "/img/products/salute-windbreakers/1-2000.avif"
+            "src": "/img/products/salute-windbreakers/r3-1-1440.avif"
           },
           {
-            "width": 2000,
+            "width": 1638,
             "format": "webp",
-            "src": "/img/products/salute-windbreakers/1-2000.webp"
+            "src": "/img/products/salute-windbreakers/r3-1-1638.webp"
+          },
+          {
+            "width": 1638,
+            "format": "avif",
+            "src": "/img/products/salute-windbreakers/r3-1-1638.avif"
           }
         ]
       },
       {
         "index": 2,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/393047958/GREENCAMO_R1.png",
-        "feedWidth": 600,
-        "feedHeight": 700,
         "width": 600,
         "height": 700,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/393047958/GREENCAMO_R1.png",
         "files": [
           {
             "width": 600,
-            "format": "avif",
-            "src": "/img/products/salute-windbreakers/2-600.avif"
+            "format": "webp",
+            "src": "/img/products/salute-windbreakers/r3-2-600.webp"
           },
           {
             "width": 600,
-            "format": "webp",
-            "src": "/img/products/salute-windbreakers/2-600.webp"
+            "format": "avif",
+            "src": "/img/products/salute-windbreakers/r3-2-600.avif"
           }
         ]
       },
       {
         "index": 3,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/393047961/BLACKCAMO_R1.png",
-        "feedWidth": 2048,
-        "feedHeight": 2389,
         "width": 2048,
         "height": 2389,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/393047961/BLACKCAMO_R1.png",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/salute-windbreakers/3-640.avif"
+            "format": "webp",
+            "src": "/img/products/salute-windbreakers/r3-3-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/salute-windbreakers/3-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/salute-windbreakers/3-960.avif"
+            "src": "/img/products/salute-windbreakers/r3-3-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/salute-windbreakers/3-960.webp"
+            "src": "/img/products/salute-windbreakers/r3-3-960.webp"
           },
           {
-            "width": 1440,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/salute-windbreakers/3-1440.avif"
+            "src": "/img/products/salute-windbreakers/r3-3-960.avif"
           },
           {
             "width": 1440,
             "format": "webp",
-            "src": "/img/products/salute-windbreakers/3-1440.webp"
+            "src": "/img/products/salute-windbreakers/r3-3-1440.webp"
           },
           {
-            "width": 2000,
+            "width": 1440,
             "format": "avif",
-            "src": "/img/products/salute-windbreakers/3-2000.avif"
+            "src": "/img/products/salute-windbreakers/r3-3-1440.avif"
           },
           {
             "width": 2000,
             "format": "webp",
-            "src": "/img/products/salute-windbreakers/3-2000.webp"
+            "src": "/img/products/salute-windbreakers/r3-3-2000.webp"
+          },
+          {
+            "width": 2000,
+            "format": "avif",
+            "src": "/img/products/salute-windbreakers/r3-3-2000.avif"
           }
         ]
       }
@@ -1492,124 +1499,115 @@
     "campaign-tee": [
       {
         "index": 1,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/425407200/1053.png",
-        "feedWidth": 1080,
-        "feedHeight": 1440,
         "width": 1080,
         "height": 1440,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/425407200/1053.png",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/campaign-tee/1-640.avif"
+            "format": "webp",
+            "src": "/img/products/campaign-tee/r3-1-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/campaign-tee/1-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/campaign-tee/1-960.avif"
+            "src": "/img/products/campaign-tee/r3-1-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/campaign-tee/1-960.webp"
+            "src": "/img/products/campaign-tee/r3-1-960.webp"
           },
           {
-            "width": 1080,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/campaign-tee/1-1080.avif"
+            "src": "/img/products/campaign-tee/r3-1-960.avif"
           },
           {
             "width": 1080,
             "format": "webp",
-            "src": "/img/products/campaign-tee/1-1080.webp"
+            "src": "/img/products/campaign-tee/r3-1-1080.webp"
+          },
+          {
+            "width": 1080,
+            "format": "avif",
+            "src": "/img/products/campaign-tee/r3-1-1080.avif"
           }
         ]
       },
       {
         "index": 2,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/425407194/1051.png",
-        "feedWidth": 1080,
-        "feedHeight": 1440,
         "width": 1080,
         "height": 1440,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/425407197/1052.png",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/campaign-tee/2-640.avif"
+            "format": "webp",
+            "src": "/img/products/campaign-tee/r3-2-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/campaign-tee/2-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/campaign-tee/2-960.avif"
+            "src": "/img/products/campaign-tee/r3-2-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/campaign-tee/2-960.webp"
+            "src": "/img/products/campaign-tee/r3-2-960.webp"
           },
           {
-            "width": 1080,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/campaign-tee/2-1080.avif"
+            "src": "/img/products/campaign-tee/r3-2-960.avif"
           },
           {
             "width": 1080,
             "format": "webp",
-            "src": "/img/products/campaign-tee/2-1080.webp"
+            "src": "/img/products/campaign-tee/r3-2-1080.webp"
+          },
+          {
+            "width": 1080,
+            "format": "avif",
+            "src": "/img/products/campaign-tee/r3-2-1080.avif"
           }
         ]
       },
       {
         "index": 3,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/425407197/1052.png",
-        "feedWidth": 1080,
-        "feedHeight": 1440,
         "width": 1080,
         "height": 1440,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/425407194/1051.png",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/campaign-tee/3-640.avif"
+            "format": "webp",
+            "src": "/img/products/campaign-tee/r3-3-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/campaign-tee/3-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/campaign-tee/3-960.avif"
+            "src": "/img/products/campaign-tee/r3-3-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/campaign-tee/3-960.webp"
+            "src": "/img/products/campaign-tee/r3-3-960.webp"
           },
           {
-            "width": 1080,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/campaign-tee/3-1080.avif"
+            "src": "/img/products/campaign-tee/r3-3-960.avif"
           },
           {
             "width": 1080,
             "format": "webp",
-            "src": "/img/products/campaign-tee/3-1080.webp"
+            "src": "/img/products/campaign-tee/r3-3-1080.webp"
+          },
+          {
+            "width": 1080,
+            "format": "avif",
+            "src": "/img/products/campaign-tee/r3-3-1080.avif"
           }
         ]
       }
@@ -3478,205 +3476,193 @@
     "ttg-cargo-joggers": [
       {
         "index": 1,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/416242707/1000000485.jpg",
-        "feedWidth": 3000,
-        "feedHeight": 4000,
-        "width": 3000,
-        "height": 4000,
+        "width": 2946,
+        "height": 4037,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/392911509/IMG_20241027_130618.jpg",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/ttg-cargo-joggers/1-640.avif"
+            "format": "webp",
+            "src": "/img/products/ttg-cargo-joggers/r3-1-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/ttg-cargo-joggers/1-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/ttg-cargo-joggers/1-960.avif"
+            "src": "/img/products/ttg-cargo-joggers/r3-1-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/ttg-cargo-joggers/1-960.webp"
+            "src": "/img/products/ttg-cargo-joggers/r3-1-960.webp"
           },
           {
-            "width": 1440,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/ttg-cargo-joggers/1-1440.avif"
+            "src": "/img/products/ttg-cargo-joggers/r3-1-960.avif"
           },
           {
             "width": 1440,
             "format": "webp",
-            "src": "/img/products/ttg-cargo-joggers/1-1440.webp"
+            "src": "/img/products/ttg-cargo-joggers/r3-1-1440.webp"
           },
           {
-            "width": 2000,
+            "width": 1440,
             "format": "avif",
-            "src": "/img/products/ttg-cargo-joggers/1-2000.avif"
+            "src": "/img/products/ttg-cargo-joggers/r3-1-1440.avif"
           },
           {
             "width": 2000,
             "format": "webp",
-            "src": "/img/products/ttg-cargo-joggers/1-2000.webp"
+            "src": "/img/products/ttg-cargo-joggers/r3-1-2000.webp"
+          },
+          {
+            "width": 2000,
+            "format": "avif",
+            "src": "/img/products/ttg-cargo-joggers/r3-1-2000.avif"
           }
         ]
       },
       {
         "index": 2,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/392911509/IMG_20241027_130618.jpg",
-        "feedWidth": 2946,
-        "feedHeight": 4037,
-        "width": 2946,
-        "height": 4037,
+        "width": 3000,
+        "height": 4000,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/416242707/1000000485.jpg",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/ttg-cargo-joggers/2-640.avif"
+            "format": "webp",
+            "src": "/img/products/ttg-cargo-joggers/r3-2-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/ttg-cargo-joggers/2-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/ttg-cargo-joggers/2-960.avif"
+            "src": "/img/products/ttg-cargo-joggers/r3-2-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/ttg-cargo-joggers/2-960.webp"
+            "src": "/img/products/ttg-cargo-joggers/r3-2-960.webp"
           },
           {
-            "width": 1440,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/ttg-cargo-joggers/2-1440.avif"
+            "src": "/img/products/ttg-cargo-joggers/r3-2-960.avif"
           },
           {
             "width": 1440,
             "format": "webp",
-            "src": "/img/products/ttg-cargo-joggers/2-1440.webp"
+            "src": "/img/products/ttg-cargo-joggers/r3-2-1440.webp"
           },
           {
-            "width": 2000,
+            "width": 1440,
             "format": "avif",
-            "src": "/img/products/ttg-cargo-joggers/2-2000.avif"
+            "src": "/img/products/ttg-cargo-joggers/r3-2-1440.avif"
           },
           {
             "width": 2000,
             "format": "webp",
-            "src": "/img/products/ttg-cargo-joggers/2-2000.webp"
+            "src": "/img/products/ttg-cargo-joggers/r3-2-2000.webp"
+          },
+          {
+            "width": 2000,
+            "format": "avif",
+            "src": "/img/products/ttg-cargo-joggers/r3-2-2000.avif"
           }
         ]
       },
       {
         "index": 3,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/392911518/IMG_20241027_131208.jpg",
-        "feedWidth": 3120,
-        "feedHeight": 4160,
         "width": 3120,
         "height": 4160,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/392911518/IMG_20241027_131208.jpg",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/ttg-cargo-joggers/3-640.avif"
+            "format": "webp",
+            "src": "/img/products/ttg-cargo-joggers/r3-3-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/ttg-cargo-joggers/3-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/ttg-cargo-joggers/3-960.avif"
+            "src": "/img/products/ttg-cargo-joggers/r3-3-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/ttg-cargo-joggers/3-960.webp"
+            "src": "/img/products/ttg-cargo-joggers/r3-3-960.webp"
           },
           {
-            "width": 1440,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/ttg-cargo-joggers/3-1440.avif"
+            "src": "/img/products/ttg-cargo-joggers/r3-3-960.avif"
           },
           {
             "width": 1440,
             "format": "webp",
-            "src": "/img/products/ttg-cargo-joggers/3-1440.webp"
+            "src": "/img/products/ttg-cargo-joggers/r3-3-1440.webp"
           },
           {
-            "width": 2000,
+            "width": 1440,
             "format": "avif",
-            "src": "/img/products/ttg-cargo-joggers/3-2000.avif"
+            "src": "/img/products/ttg-cargo-joggers/r3-3-1440.avif"
           },
           {
             "width": 2000,
             "format": "webp",
-            "src": "/img/products/ttg-cargo-joggers/3-2000.webp"
+            "src": "/img/products/ttg-cargo-joggers/r3-3-2000.webp"
+          },
+          {
+            "width": 2000,
+            "format": "avif",
+            "src": "/img/products/ttg-cargo-joggers/r3-3-2000.avif"
           }
         ]
       },
       {
         "index": 4,
-        "source": "cdn-derived",
-        "sourceUrl": "https://assets.bigcartel.com/product_images/392911512/IMG_20241027_130834.jpg",
-        "feedWidth": 3120,
-        "feedHeight": 4160,
         "width": 3120,
         "height": 4160,
+        "sourceUrl": "https://assets.bigcartel.com/product_images/392911512/IMG_20241027_130834.jpg",
         "files": [
           {
             "width": 640,
-            "format": "avif",
-            "src": "/img/products/ttg-cargo-joggers/4-640.avif"
+            "format": "webp",
+            "src": "/img/products/ttg-cargo-joggers/r3-4-640.webp"
           },
           {
             "width": 640,
-            "format": "webp",
-            "src": "/img/products/ttg-cargo-joggers/4-640.webp"
-          },
-          {
-            "width": 960,
             "format": "avif",
-            "src": "/img/products/ttg-cargo-joggers/4-960.avif"
+            "src": "/img/products/ttg-cargo-joggers/r3-4-640.avif"
           },
           {
             "width": 960,
             "format": "webp",
-            "src": "/img/products/ttg-cargo-joggers/4-960.webp"
+            "src": "/img/products/ttg-cargo-joggers/r3-4-960.webp"
           },
           {
-            "width": 1440,
+            "width": 960,
             "format": "avif",
-            "src": "/img/products/ttg-cargo-joggers/4-1440.avif"
+            "src": "/img/products/ttg-cargo-joggers/r3-4-960.avif"
           },
           {
             "width": 1440,
             "format": "webp",
-            "src": "/img/products/ttg-cargo-joggers/4-1440.webp"
+            "src": "/img/products/ttg-cargo-joggers/r3-4-1440.webp"
           },
           {
-            "width": 2000,
+            "width": 1440,
             "format": "avif",
-            "src": "/img/products/ttg-cargo-joggers/4-2000.avif"
+            "src": "/img/products/ttg-cargo-joggers/r3-4-1440.avif"
           },
           {
             "width": 2000,
             "format": "webp",
-            "src": "/img/products/ttg-cargo-joggers/4-2000.webp"
+            "src": "/img/products/ttg-cargo-joggers/r3-4-2000.webp"
+          },
+          {
+            "width": 2000,
+            "format": "avif",
+            "src": "/img/products/ttg-cargo-joggers/r3-4-2000.avif"
           }
         ]
       }
@@ -4243,5 +4229,6 @@
         }
       ]
     }
-  }
+  },
+  "refreshedAt": "2026-12-06T23:13:34.898Z"
 }

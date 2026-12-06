@@ -1,45 +1,19 @@
+import Image from "next/image";
 import Link from "next/link";
-import ProductGrid from "@/components/ProductGrid";
-import Slideshow from "@/components/Slideshow";
-import { featuredProducts, manifest, site } from "@/lib/data";
+import Picture from "@/components/Picture";
+import { getProduct, productImages } from "@/lib/data";
 import { pictureData } from "@/lib/images";
+import { leadSlugs } from "@/lib/storefront";
 
 export default function Home() {
-  const { home } = site;
-  const slides = home.slideshow.map((s, i) =>
-    pictureData(manifest.site[`slideshow-${i + 1}`], {
-      alt: s.alt,
-      sizes: "(max-width: 1300px) calc(100vw - 40px), 1220px",
-      preload: i === 0,
-    }),
-  );
-  return (
-    <>
-      <div className="home-welcome">
-        <Slideshow slides={slides} />
-        <div className="welcome">
-          <div className="welcome__header">{home.heroHeading}</div>
-          <Link className="button welcome__button" href={home.shopNow.href}>
-            {home.shopNow.label}
-          </Link>
-        </div>
-      </div>
-      <div className="home-video">
-        <iframe
-          src={`https://www.youtube-nocookie.com/embed/${home.featuredVideo.youtubeId}`}
-          loading="lazy"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowFullScreen
-        />
-      </div>
-      <div className="featured">
-        <h1 className="featured__title">{home.featuredTitle}</h1>
-        <div className="featured__message">{home.tagline}</div>
-      </div>
-      <ProductGrid products={featuredProducts()} />
-      <Link className="button button--centered" href={home.allProducts.href}>
-        {home.allProducts.label}
-      </Link>
-    </>
-  );
+ return <>
+  <section className="front-intro" aria-labelledby="front-title"><div><p className="eyebrow">TOUGH TIMEZ GEAR</p><h1 id="front-title"><span className="life-line">LIFE IS TOUGH.</span><br />STAY <span>FRESH.</span></h1></div><p className="front-manifesto">THE BRAND THAT REPRESENTS<br />NO MATTER WHAT LIFE THROWS AT YOU!</p></section>
+  <section className="front-leads" aria-labelledby="lead-title"><div className="section-heading"><h2 id="lead-title">Life Is Tough. Make your statement.</h2><Link href="/products">Shop all gear</Link></div><div className="lead-grid">{leadSlugs.map((slug, i) => {
+   const p=getProduct(slug)!; const image=productImages(slug)[0];
+   return <article className="lead-card" key={slug}><Link className="lead-image" href={`/product/${slug}`}>{i===0 ? <Image src="/img/editorial/life-is-tough-campaign.webp" width={750} height={1000} alt="Supplied TTG Life Is Tough hoodie campaign image, styled with tan trousers" sizes="(max-width: 700px) 90vw, 40vw" priority /> : i===1 ? <Image src="/img/editorial/stay-fresh-campaign.webp" width={1000} height={1227} alt="Red Stay Fresh Campaign Tee product artwork" sizes="(max-width: 700px) 90vw, 29vw" /> : <Picture data={pictureData(image,{alt:p.name,sizes:"(max-width: 700px) 90vw, 29vw"})} />}<span className="lead-kind">{["LIFE IS TOUGH · HOODIE","STAY FRESH · CAMPAIGN","TTG LOGO GEAR"][i]}</span></Link><div className="lead-info"><h3><Link href={`/product/${slug}`}>{p.name}</Link></h3><span>${p.price.toFixed(2)}</span></div><Link className="text-link" href={`/product/${slug}`}>Explore the piece</Link></article>;
+  })}</div></section>
+  <section className="front-collections" aria-labelledby="collections-title"><div className="section-heading"><div><p className="eyebrow">DESIGNS WITH THEIR OWN IDENTITY</p><h2 id="collections-title">Find your TTG.</h2></div><Link href="/products">Shop all gear</Link></div><div className="collection-links"><Link href="/collections/life-is-tough"><span>Life Is Tough</span><small>The campaign design. Hoodies, tees and sets.</small></Link><Link href="/collections/brand-logos"><span>TTG Logo Gear</span><small>Wear the name. Make it recognizable.</small></Link><Link href="/collections/salute-the-truth"><span>Salute the Truth</span><small>A dedicated collection within TTG.</small></Link></div><nav className="shop-by-piece" aria-label="Shop by garment"><span>SHOP BY PIECE</span><Link href="/category/tshirts">Tees</Link><Link href="/category/hoodies">Hoodies</Link><Link href="/category/sweat-suit-combo">Matching sets</Link><Link href="/products">All gear</Link></nav></section>
+  <section className="front-story" aria-labelledby="story-title"><div className="story-photo"><Image src="/img/editorial/ttg-booth.webp" width={1080} height={810} alt="Actual TTG vendor booth with garments, a clothing rack and the Ski Mask Larry standee" sizes="(max-width: 700px) 90vw, 48vw" /></div><div className="story-copy"><p className="eyebrow">FROM THE BOOTH TO THE SCREEN</p><h2 id="story-title">Live Free,<br />True &amp; Unique.</h2><p>Tough Timez Gear brings clothing and inspiration to the human experience. The hard days, the good days, and the way you choose to show up. Wear your truth. Keep your own style.</p><div className="story-actions"><Link className="button" href="/mission-statement">The story behind TTG</Link><Link className="text-link" href="/brand-library">Explore the brand library</Link></div></div></section>
+  <section className="front-media" aria-labelledby="media-title"><div><p className="eyebrow">FROM THE TTG WORLD</p><h2 id="media-title">Meet Ski Mask Larry.</h2><p>The fictional correspondent of Newsflash TV, brought to life from a TTG graphic. His world connects the News Anchor Tee with the brand’s video storytelling.</p><div className="media-actions"><Link className="text-link" href="/product/news-anchor-tee">See the News Anchor Tee</Link><Link className="text-link" href="/tough-timez-gear-media">Explore TTG media</Link></div></div><Link href="/tough-timez-gear-media" className="media-image"><Image src="/img/site/newsflash-tv.png" width={788} height={544} alt="Newsflash TV — Ski Mask Larry’s show logo" sizes="(max-width: 700px) 90vw, 40vw" /></Link></section>
+ </>;
 }

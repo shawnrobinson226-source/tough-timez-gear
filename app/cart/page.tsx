@@ -1,22 +1,3 @@
-import Link from "next/link";
-import { site } from "@/lib/data";
-import { metaFor } from "@/lib/metadata";
-
-export const metadata = metaFor("/cart");
-
-// Static empty-cart state, as live shows it with nothing added. No cart state yet
-// (docs/TODO-owner-decisions.md).
 export default function CartPage() {
-  const { cart } = site;
-  return (
-    <>
-      <h1 className="page-title">{cart.title}</h1>
-      <div className="cart-empty">
-        <div className="message-banner">{cart.empty}</div>
-        <Link className="button" href={cart.continueShopping.href}>
-          {cart.continueShopping.label}
-        </Link>
-      </div>
-    </>
-  );
+ return <section className="page-content service-page"><h1 className="page-title">Continue at the TTG store</h1><p>Purchases and cart details are handled by the existing store during this design test.</p><a className="button" href="https://www.toughtimezgear.com/cart">Open your store cart</a></section>;
 }

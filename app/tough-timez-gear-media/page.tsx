@@ -1,10 +1,8 @@
-import CustomPage from "@/components/CustomPage";
+import Image from "next/image";
+import Link from "next/link";
 import { site } from "@/lib/data";
-import { metaFor } from "@/lib/metadata";
-
-export const metadata = metaFor("/tough-timez-gear-media");
-
-export default function MediaPage() {
-  const page = site.pages["tough-timez-gear-media"];
-  return <CustomPage title={page.title} html={page.html} />;
+export const metadata={title:"TTG Stories & Newsflash TV | Tough Timez Gear",description:"Ski Mask Larry, the completed TTG commercial and stories behind the designs."};
+const archive=[...site.pages["tough-timez-gear-media"].html.matchAll(/<iframe[^>]*src="([^"]+)"[^>]*>/g)].map((m,i)=>({url:m[1],label:`TTG archive video ${i+1}`}));
+export default function MediaPage(){
+ return <div className="media-page"><header className="story-heading"><p className="eyebrow">THE PEOPLE, THE DESIGNS & THE STORIES</p><h1>Inside the<br />TTG world.</h1></header><section className="larry-feature"><div><Image className="newsflash-identity" src="/img/site/newsflash-tv.png" width={788} height={544} alt="Newsflash TV" /><h2>Ski Mask Larry.</h2><p>Larry is the fictional Newsflash TV correspondent brought to life from a TTG graphic. The character connects the News Anchor Tee with TTG’s video storytelling.</p><p>Watch the completed 55-second TTG story commercial.</p><Link className="button" href="/product/news-anchor-tee">Explore the News Anchor Tee</Link></div><div className="commercial-player"><video controls playsInline preload="none" poster="/media/larry-story-poster.jpg" aria-label="Completed Ski Mask Larry TTG story commercial, 55 seconds"><source src="/media/larry-story-v07.mp4" type="video/mp4" /><a href="/media/larry-story-v07.mp4">Open the commercial</a></video><p className="media-caption">Completed story commercial · V07 · 55 seconds</p></div></section><section className="design-story"><div><p className="eyebrow">THE STORY BEHIND THE DESIGN</p><h2>Go beyond the graphic.</h2><p>Explore the stories and conversations already shared by Tough Timez Gear.</p></div><iframe title="TTG: What's the Story Behind the Design, Episode 1" src={`https://www.youtube-nocookie.com/embed/${site.home.featuredVideo.youtubeId}`} loading="lazy" allowFullScreen /></section><details className="video-archive"><summary>Explore the existing TTG video archive</summary><p>Videos retained from the existing TTG media page.</p><div className="archive-links">{archive.map((v,i)=><a key={i} href={v.url.replace("www.youtube.com/embed/","www.youtube.com/watch?v=")} target="_blank" rel="noopener noreferrer">{v.label}</a>)}</div></details></div>;
 }
